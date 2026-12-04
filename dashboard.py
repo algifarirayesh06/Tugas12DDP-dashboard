@@ -31,9 +31,9 @@ if df is not None and kolom is not None and jenis != "Semua":
     df = df[df[kolom].astype(str).str.strip().str.lower() == jenis.lower()] 
 
 kol1, kol2, kol3 = st.columns(3)
-kol1.metric("Durasi", 60)
-kol2.metric("Rata-rata Kalori Terbakar", 78.4)
-kol3.metric("Kalori Tertinggi", 97)
+kol1.metric("Durasi", 1210)
+kol2.metric("Rata-rata Kalori Terbakar",379.09)
+kol3.metric("Kalori Tertinggi", 640)
 
 tab1, tab2 = st.tabs(["Tabel", "Grafik"])
 
